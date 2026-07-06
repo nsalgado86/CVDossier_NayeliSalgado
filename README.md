@@ -43,8 +43,14 @@ Todo el texto vive dentro de `index.html`. Ábrelo con cualquier editor (o el l�
 
 ## Enlazar los documentos probatorios
 
-Por ahora todos los botones apuntan a una carpeta genérica de Drive
-(`https://drive.google.com/drive/my-drive`). Sustituye cada `href` por el enlace
-público de cada documento (constancia, diploma, PDF, etc.). Recuerda poner los
-archivos de Drive como **"Cualquier persona con el enlace: Lector"** para que se
-puedan abrir desde el sitio.
+Todos los botones apuntan a la carpeta de Drive del dossier
+(`https://drive.google.com/drive/folders/1HsMdgyI2nwfYZ-YcTqpHJlYDIk19C8gd`).
+Si más adelante quieres que un botón abra un documento específico en vez de la
+carpeta completa, sustituye ese `href` por el enlace público del documento
+(constancia, diploma, PDF, etc.).
+
+Recuerda compartir la carpeta (y sus archivos) como **"Cualquier persona con el
+enlace: Lector"** para que se puedan abrir desde el sitio. Usa siempre la forma
+del enlace **sin** `/u/1/` (es decir, `drive/folders/…` y no
+`drive/u/1/folders/…`): el `/u/1/` obliga a usar la segunda cuenta de Google del
+visitante y falla para quien no tenga esa misma sesión.
