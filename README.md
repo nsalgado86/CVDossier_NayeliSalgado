@@ -7,6 +7,7 @@ Sitio estático (bilingüe EN/ES) del dossier académico, listo para GitHub Page
 | Archivo        | Para qué sirve                                                        |
 |----------------|-----------------------------------------------------------------------|
 | `index.html`   | El dossier completo. Un solo archivo autocontenido (HTML + CSS + JS). |
+| `fotos.html`   | Galería de fotos (bloques por evento, con visor ampliado). Los botones «photos/fotos» del dossier abren esta página. Para agregar fotos, edita la lista `GALLERY` al final del archivo. |
 | `.nojekyll`    | Le dice a GitHub Pages que sirva los archivos tal cual, sin procesarlos con Jekyll. **No lo borres.** |
 | `404.html`     | Página que se muestra si alguien entra a una URL inexistente.         |
 | `README.md`    | Este archivo (no se publica en el sitio).                             |
